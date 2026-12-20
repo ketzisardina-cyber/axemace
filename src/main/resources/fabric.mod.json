@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "axemace",
+  "version": "${version}",
+  "name": "Axe Mace Combo",
+  "description": "Press a key to hit the targeted entity with an axe and then a mace in the same tick.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.axemace.AxeMaceClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
